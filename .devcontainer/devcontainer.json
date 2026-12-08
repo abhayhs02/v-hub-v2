@@ -1,0 +1,24 @@
+{
+  "name": "Power BI PBIP workspace",
+
+  // Same base image as the default Codespace, so existing tooling (git, gh, node, python) is preserved.
+  "image": "mcr.microsoft.com/devcontainers/universal:6",
+
+  // Installs design-reference tooling (PPTX/PDF reading and slide rendering) and Claude Code.
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "analysis-services.TMDL",
+        "ms-python.python",
+        "mechatroner.rainbow-csv"
+      ]
+    }
+  },
+
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb"
+  }
+}

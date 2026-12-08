@@ -45,5 +45,5 @@ Approximate Data Size: Unknown.
 Refresh Requirement: Display the latest refresh date and time on applicable analytical pages; refresh frequency to be confirmed with source owners.
 Historical Data Required: Yes. Monthly and financial-year history is required for time views, trends, matrices, plan comparisons, and month-on-month performance.
 RLS / User Access Required?: Yes. Access must respect the user's authorised Area and Service scope, with All access shown only where permitted.
-Design Reference Available?: design-taste.md and VOIS HUB 2.0 - Working File.pptx.
+Design Reference Available?: design-taste.md and dashboard-design.pptx.
 Special Requirements / Notes: Match the approved wireframe as closely as Power BI permits. Use Segoe UI throughout and Calibri for commentary. Use only wireframe colours. Canvas size and other shared rules must be documented once, not repeated for every page. Ignore duplicate and blank wireframe sheets. Preserve consistent top navigation, breadcrumbs, bookmark states, right-side commentary panels, status colours, accessibility, reset behaviour, blank/error states, and Powered by DAIS placement where shown.

@@ -433,7 +433,7 @@ The approved wireframe is the source of truth for composition, content hierarchy
 
 | Asset | Status | Use as reference for | Do not copy |
 |---|---|---|---|
-| VOIS HUB 2.0 - Working File.pptx | Approved | Full visual direction, layout, navigation, colours, typography hierarchy, page templates, chart placement, commentary panels, status treatment | Duplicate sheets, blank slides, placeholder data, temporary names, and dates |
+| dashboard-design.pptx | Approved | Full visual direction, layout, navigation, colours, typography hierarchy, page templates, chart placement, commentary panels, status treatment | Duplicate sheets, blank slides, placeholder data, temporary names, and dates |
 | design-taste (1).md | Superseded by this completed file | Section structure and governance purpose | “To be completed” placeholders |
 
 ### Distinct page templates to preserve
