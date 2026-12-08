@@ -1,39 +1,49 @@
-Fill the fields below before starting a new Power BI project. Keep answers short; leave a field blank if undecided so the BI Architect can ask only the missing questions.
-Dashboard Name becomes the report/project name (for example, Inventory Management) and can later be used for the .pbix/.pbip naming.
-
-Dashboard Name: (ex: Inventory Management)
-Dashboard Purpose:
-Business Use Case:
-Target Users / Audience:
-Customer / Business Area:
-Customer Expectations / Key Outcome:
-Number of Pages:
-Page Names:
-Page Navigation Type: (Top / Side / Tabs / Other)
-Dashboard Style: (Executive / Operational / Analytical / App-like / Other)
-
-Canvas Type: Standard 16:9/Custom/Visual Designer will decide
-Custom Width x Height of Canvas: None/2360 px × 1090 px(Full Browser Screen Type)/1580 px × Custom Width (Scrollable Type Design) 
-Scrolling Preference: None/Vertical scrolling allowed/Vertical scrolling preferred for detailed pages/Let the Visual Designer decide
-Additional Canvas Notes: give a description
-
-Mandatory Pages: Page 1, Page 2, Page 3..
-Page 1 Description:
-Page 2 Description:
-Page 3 Description:
-
-Slicers required: Slicer 1, Slicer 2...
-Slicer 1 Description:
-Slicer 1 Description:
-
-Main KPIs / Metrics:
-Main Analysis Dimensions: (ex: Date, Customer, Product, Region)
-Data Source Type: (Excel / CSV / SQL / SharePoint / Fabric / API / Other)
-Data Availability: (Real Data / Sample Data / Schema Only / No Data)
-Use Synthetic / Dummy Data if needed?: (Yes / No)
-Approximate Data Size: (Rows / Unknown)
-Refresh Requirement: (Manual / Daily / Hourly / Other)
-Historical Data Required:
-RLS / User Access Required?: (Yes / No + short detail)
-Design Reference Available?: (design-taste.md / PPTX / Figma / Image / Existing Dashboard / None)
-Special Requirements / Notes:
+Dashboard Name: VOIS Hub 2.0
+Dashboard Purpose: Provide a single pane of glass for VOIS 360° performance, strategic KPIs, customer, growth, financial, service tower, and deal performance.
+Business Use Case: Executive and operational monitoring of KPI performance, trends, targets, commentary, service lines, customers, centres, financial metrics, pipeline, and new deals.
+Target Users / Audience: VOIS leadership, pillar owners, service tower leaders, centre leaders, customer account teams, finance teams, sales teams, and authorised report users.
+Customer / Business Area: VOIS enterprise performance management across Customer Centricity, Growth Mindset, Operating Model Simplicity, Be Unrivalled, and Partnership Success.
+Customer Expectations / Key Outcome: A consistent app-like Power BI dashboard that matches the approved wireframe and enables users to monitor performance, identify risks, compare business areas, and review strategic commentary.
+Number of Pages: 13 distinct page templates; duplicate and blank wireframe sheets excluded.
+Page Names: Welcome / Access; 360° VOIS Scorecard; Centre Level Analysis; Horizon 2 KPIs; Service Tower Performance Levers; VOIS Goals; Customer NPS; Revenue Metrics; Sales Pipeline Metrics; FTE & Non-FTE Based Revenue; New Deal View; VOIS Penetration; Help & Support.
+Page Navigation Type: Top navigation with breadcrumbs and page-level bookmark tabs.
+Dashboard Style: Executive, analytical, compact, modern, premium, and app-like.
+Canvas Type: Custom.
+Custom Width x Height of Canvas: 2360 px × 1090 px (full-browser-screen design).
+Scrolling Preference: None. All primary content must fit within the fixed canvas; use tooltips, bookmarks, drill-through, or show/hide panels for supporting detail.
+Additional Canvas Notes: Use one persistent VOIS Hub application shell across analytical pages. Apply a 12-column grid, 20 px outer margins, 20 px major section gaps, and 12 px internal visual gaps. Do not repeat global canvas specifications for each page.
+Mandatory Pages: Welcome / Access; 360° VOIS Scorecard; Centre Level Analysis; Horizon 2 KPIs; Service Tower Performance Levers; VOIS Goals; Customer NPS; Revenue Metrics; Sales Pipeline Metrics; FTE & Non-FTE Based Revenue; New Deal View; VOIS Penetration; Help & Support.
+Page 1 Description: Welcome and access page with personalised greeting, area/service access summary, VOIS Hub introduction, and Start Here navigation.
+Page 2 Description: 360° VOIS Scorecard with pillar navigation, performance snapshot, reporting month, historical KPI performance, detailed/time views, and KPI status summary.
+Page 3 Description: Centre Level Analysis with KPI comparison by VOIS centre and service line, matrix view, KPI category tabs, and KPI dictionary for definitions and logic.
+Page 4 Description: Horizon 2 KPI view with CSM/VOE and domain tabs, strategic themes, KPI summaries, detailed performance, and Strategic Summary commentary.
+Page 5 Description: Service Tower Performance Levers with Detailed View, Trend View, and Commentary View bookmarks for service tower KPIs, trends, and strategic actions.
+Page 6 Description: VOIS Goals page covering Customer Centricity, Growth Mindset, Operating Model Simplicity, and Strategic Comments.
+Page 7 Description: Customer NPS page with key metric, service line and customer filters, yearly/FY/survey views, service line and customer distributions, timeline, performance matrix, and Strategic Summary.
+Page 8 Description: Revenue Metrics page with revenue and efficiency KPI groups, service line analysis, plan alignment, historical trend, performance matrix, and Strategic Summary.
+Page 9 Description: Sales Pipeline Metrics page with pipeline scale, deal value, pipeline momentum, qualification mix, service line/customer analysis, Top 10 Opportunities, performance matrix, and Strategic Summary.
+Page 10 Description: FTE & Non-FTE Based Revenue page with revenue model KPI cards, service line/customer analysis, timeline, performance matrix, unit toggle, and Strategic Summary.
+Page 11 Description: New Deal View with month and deal selection, Summary and Financial Overview tabs, deal commentary, selected deal overview, workstream status, financial metrics, and RAG movement.
+Page 12 Description: VOIS Penetration page with share-of-wallet analysis across functions and paying entities, penetration matrix, strategic commentary, and optional filter panel.
+Page 13 Description: Help & Support page for report guidance, KPI definitions, navigation support, ownership, and contact information.
+Slicers required: Reporting Month; Date/Period; Pillar; Domain; KPI/Key Metric; Centre; Area; Service/Service Line; Customer; Deal; Year/FY; Survey; Revenue Unit; View Toggle.
+Slicer 1 Description: Reporting Month or Date/Period slicer controls the reporting period and historical context.
+Slicer 2 Description: Pillar and Domain slicers limit the report to the relevant strategic pillar and functional domain.
+Slicer 3 Description: KPI/Key Metric slicer selects the metric shown across KPI cards, charts, trends, and matrices.
+Slicer 4 Description: Centre, Area, Service, and Service Line slicers scope performance to the authorised organisational level.
+Slicer 5 Description: Customer slicer filters customer-level performance and distributions.
+Slicer 6 Description: Deal slicer selects a deal for New Deal Summary and Financial Overview analysis.
+Slicer 7 Description: Year/FY and Survey toggles switch the Customer NPS reporting basis.
+Slicer 8 Description: Revenue Unit toggle switches between €M and percentage where applicable.
+Slicer 9 Description: View toggles switch between Detailed, Trend, Commentary, Summary, Financial Overview, Matrix, and Dictionary views using bookmarks.
+Main KPIs / Metrics: Total KPIs; On Track; Caution; Attention Needed; Reporting Month; Customer NPS; Promoters; Passives; Detractors; BAU Revenue; Total Revenue; FTE Revenue; Non-FTE Revenue; Plan Alignment; Cost Efficiency; Committed Growth; Pipeline Value; Qualified Opportunities; Unqualified Opportunities; New TCR; Opportunity Volume; Major Deal Contribution; VOIS Penetration; Share of Wallet; Workstream RAG Status; Deal Financial Overview; Actual; Target; Variance; Month-on-Month Trend.
+Main Analysis Dimensions: Date; Reporting Month; Financial Year; Survey; Pillar; Domain; KPI; KPI Category; Centre; Area; Service; Service Line; Customer; Deal; Opportunity; Qualification Status; Revenue Type; Function; Paying Entity; Workstream; RAG Status.
+Data Source Type: 
+Data Availability: Real Data.
+Use Synthetic / Dummy Data if needed?: No; use only for prototyping if real data or a required field is temporarily unavailable and clearly label it as synthetic.
+Approximate Data Size: Unknown.
+Refresh Requirement: Display the latest refresh date and time on applicable analytical pages; refresh frequency to be confirmed with source owners.
+Historical Data Required: Yes. Monthly and financial-year history is required for time views, trends, matrices, plan comparisons, and month-on-month performance.
+RLS / User Access Required?: Yes. Access must respect the user's authorised Area and Service scope, with All access shown only where permitted.
+Design Reference Available?: design-taste.md and VOIS HUB 2.0 - Working File.pptx.
+Special Requirements / Notes: Match the approved wireframe as closely as Power BI permits. Use Segoe UI throughout and Calibri for commentary. Use only wireframe colours. Canvas size and other shared rules must be documented once, not repeated for every page. Ignore duplicate and blank wireframe sheets. Preserve consistent top navigation, breadcrumbs, bookmark states, right-side commentary panels, status colours, accessibility, reset behaviour, blank/error states, and Powered by DAIS placement where shown.
